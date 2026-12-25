@@ -9,7 +9,7 @@
 使用 root 登录时，复制下面一行。
 
 ```bash
-curl -qfsS https://raw.githubusercontent.com/zhaomo08/sb-install/42942d5fc2e8a72009faa44658913fa806c2b83c/install.sh | bash
+curl -qfsSL --proto '=https' https://github.com/zhaomo08/sb-install/releases/download/v1.0.0/install.sh | bash
 ```
 
 普通用户将末尾的 `| bash` 换成 `| sudo bash`。等终端提示后再粘贴 Token，按回车。不要把凭据写到命令行或公开提交。
@@ -21,8 +21,10 @@ curl -qfsS https://raw.githubusercontent.com/zhaomo08/sb-install/42942d5fc2e8a72
 以下命令会请求 Token，下载源码，检查摘要和脚本语法后清理临时目录。无需 root，不会启动安装器。
 
 ```bash
-curl -qfsS https://raw.githubusercontent.com/zhaomo08/sb-install/42942d5fc2e8a72009faa44658913fa806c2b83c/install.sh | bash -s -- --check
+curl -qfsSL --proto '=https' https://github.com/zhaomo08/sb-install/releases/download/v1.0.0/install.sh | bash -s -- --check
 ```
+
+安装引导脚本 v1.0.0 的 SHA-256 为 `2aa28b2a41e824af46d43ad3fffb10c34211ba1c85106d014315fe6e99607bc6`。
 
 ## 安装后
 
